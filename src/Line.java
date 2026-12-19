@@ -39,7 +39,7 @@ public class Line {
 
     @Override
     public String toString() {
-        return "Линия от {" + start.getX() + ";" + start.getY() +
-                "} до {" + end.getX() + ";" + end.getY() + "}";
+        return "Линия от {" + start.getX() + ";" + start.getY()
+                + "} до {" + end.getX() + ";" + end.getY() + "}";
     }
 }
